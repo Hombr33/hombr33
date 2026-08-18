@@ -6,11 +6,11 @@
 <h1 align="center">Hi, I'm <a href="https://github.com/hombr33">hombr33</a></h1>
 
 <p align="center">
-  <strong>Senior Software Engineer</strong> · Full Stack · AI · Cloud · 10+ years
+  <strong>Senior Python & AI Engineer</strong> · LLM Systems · RAG · Search & Retrieval · Cloud
 </p>
 
 <p align="center">
-  Building scalable products end-to-end — from polished UIs to resilient APIs, AI-powered features, and cloud infrastructure.
+  Building production-grade AI systems with Python — from intelligent APIs and agentic workflows to grounded retrieval, document intelligence, and scalable cloud infrastructure.
 </p>
 
 <p align="center">
@@ -18,112 +18,86 @@
     <img src="https://img.shields.io/badge/GitHub-hombr33-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Experience-10%2B%20Years-0A66C2?style=for-the-badge" alt="Experience" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20AI-2EA44F?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-Python%20%26%20AI-2EA44F?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Specialty-RAG%20%26%20LLM%20Systems-7B61FF?style=for-the-badge" alt="RAG and LLM Systems" />
 </p>
 
 ---
 
 ## About Me
 
-I'm a software engineer with **over 10 years of experience** delivering production systems across the stack. I design and ship modern frontend applications, high-performance backends, AI-powered features, data layers, and cloud-native infrastructure — with a strong bias toward clean architecture, maintainability, and measurable impact.
+I'm a senior software engineer focused on **Python, AI/LLM systems, RAG, semantic search, vector retrieval, document intelligence, and scalable backend architecture**.
 
-- End-to-end ownership: product UI → API → AI/ML → data → deployment
-- Building LLM apps, RAG pipelines, agents, and intelligent product features
-- Strong focus on performance, security, and developer experience
-- Comfortable leading technical decisions and mentoring engineers
-- Experienced across startups and enterprise-scale environments
+My recent work has centered on building production AI systems that do more than call a model — they retrieve the right evidence, validate structured outputs, orchestrate multi-step workflows, and return grounded answers with traceable citations.
+
+- Building production APIs with **Python, FastAPI, Pydantic, SQLAlchemy, and AsyncIO**
+- Designing **RAG pipelines, agentic workflows, semantic search, and vector retrieval**
+- Integrating **Anthropic Claude, OpenAI, and Google Gemini**
+- Building document extraction, classification, enrichment, and search workflows
+- Designing high-throughput backend services and distributed systems
+- Working with PostgreSQL, MongoDB Atlas, vector search, and retrieval ranking
+- Deploying containerized AI services with Docker, Kubernetes, and cloud infrastructure
+- Supporting AI products with React, Next.js, and TypeScript when full-stack delivery is needed
 
 ---
 
 ## Tech Stack
 
-### Frontend
+### Python & Backend
 
 | | |
 |---|---|
-| **Core** | React · Next.js · TypeScript · JavaScript (ES6+) · HTML5 · CSS3 |
-| **Frameworks** | Angular · Vue.js |
-| **State & Data** | Redux · Zustand · React Query · Context API |
-| **Styling** | Tailwind CSS · Sass/SCSS · Styled Components · CSS Modules |
-| **UI & Tooling** | Material UI · shadcn/ui · Storybook · Vite · Webpack |
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-### Backend
-
-| | |
-|---|---|
-| **Python** | FastAPI · Django · Flask |
-| **.NET** | C# · ASP.NET · ASP.NET Core · Entity Framework |
-| **Java** | Spring Boot · Maven / Gradle |
-| **Node.js** | Express.js · NestJS · REST · GraphQL |
-| **APIs** | REST · GraphQL · gRPC · WebSockets · OpenAPI / Swagger |
+| **Core** | Python · FastAPI · Pydantic · SQLAlchemy · AsyncIO |
+| **APIs** | REST · OpenAPI / Swagger · WebSockets · SSE |
+| **Architecture** | Microservices · Distributed Systems · Event-Driven Systems · Clean Architecture |
+| **Processing** | Async Processing · Concurrent Workflows · Background Jobs · Data Pipelines |
+| **Testing** | PyTest · Unit Testing · Integration Testing · API Testing |
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="PyTest" />
 </p>
 
-### Databases
+### AI, LLMs & RAG
 
 | | |
 |---|---|
-| **SQL** | PostgreSQL · MySQL · SQL Server · SQLite |
-| **NoSQL** | MongoDB · Redis · DynamoDB · Elasticsearch |
-| **Vector** | Pinecone · Weaviate · Chroma · pgvector · FAISS |
-| **Data** | Prisma · SQLAlchemy · TypeORM · Entity Framework · migrations & indexing |
+| **LLM Providers** | Anthropic Claude · OpenAI · Google Gemini |
+| **RAG** | Retrieval-Augmented Generation · Hybrid Retrieval · Context Grounding |
+| **Search** | Semantic Search · Vector Search · Fuzzy Matching · Metadata Filtering · Ranking |
+| **Agentic AI** | Multi-Step Retrieval · Tool Calling · Workflow Orchestration |
+| **LLM Reliability** | Structured Outputs · Citation Grounding · Validation · Guardrails |
+| **Document AI** | Extraction · Classification · Enrichment · Reference Discovery |
+| **Embeddings** | Embedding Workflows · Vector Similarity · Retrieval Pipelines |
+| **AI Engineering** | Prompt Engineering · Context Construction · Evaluation-Oriented Design |
+
+<p>
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/RAG-7B61FF?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_Search-005571?style=flat-square" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/Agentic_AI-2EA44F?style=flat-square" alt="Agentic AI" />
+</p>
+
+### Data & Retrieval
+
+| | |
+|---|---|
+| **Relational** | PostgreSQL · SQLite |
+| **NoSQL** | MongoDB · MongoDB Atlas · Redis |
+| **Vector** | pgvector · Vector Search · Embedding Indexes |
+| **Search** | MongoDB Atlas Search · Semantic Retrieval · Hybrid Ranking |
+| **Data Workflows** | Data Processing · Validation · Normalization · Deduplication · Batch Processing |
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone" />
-</p>
-
-### AI & Machine Learning
-
-| | |
-|---|---|
-| **LLMs & APIs** | OpenAI · Anthropic Claude · Google Gemini · Azure OpenAI · Hugging Face |
-| **Frameworks** | LangChain · LlamaIndex · LangGraph · Haystack · Semantic Kernel |
-| **ML / Deep Learning** | PyTorch · TensorFlow · Keras · scikit-learn · NumPy · Pandas |
-| **Patterns** | RAG · Agents · Fine-tuning · Prompt engineering · Embeddings · Tool calling |
-| **AI Infra** | OpenAI Assistants API · Vercel AI SDK · Ollama · vLLM · MLflow · Weights & Biases |
-| **Computer Vision / NLP** | Transformers · spaCy · OpenCV · Whisper · Stable Diffusion |
-| **Cloud AI** | AWS Bedrock · SageMaker · Vertex AI · Azure AI / Cognitive Services |
-
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Bedrock" />
-  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
-  <img src="https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure AI" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
 </p>
 
 ### Cloud & DevOps
@@ -132,9 +106,9 @@ I'm a software engineer with **over 10 years of experience** delivering producti
 |---|---|
 | **Cloud** | AWS · Google Cloud (GCP) · Microsoft Azure |
 | **Containers** | Docker · Kubernetes · Docker Compose |
-| **IaC & CI/CD** | Terraform · GitHub Actions · GitLab CI · Azure DevOps · Jenkins |
-| **Services** | EC2 · Lambda · S3 · RDS · Cloud Run · App Service · Cloud Functions |
-| **Observability** | Prometheus · Grafana · CloudWatch · ELK Stack · Sentry |
+| **CI/CD** | GitHub Actions · Jenkins · GitLab CI · Cloud Build |
+| **Infrastructure** | Terraform · Linux · Reverse Proxy · HTTPS |
+| **Observability** | Grafana · CloudWatch · Sentry · Logging & Monitoring |
 
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
@@ -143,34 +117,135 @@ I'm a software engineer with **over 10 years of experience** delivering producti
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-### Practices & Tools
+### Supporting Frontend
 
 | | |
 |---|---|
-| **Architecture** | Microservices · Clean Architecture · Domain-Driven Design · Event-driven systems |
-| **Quality** | Unit / Integration testing · Jest · PyTest · xUnit · TDD |
-| **Collaboration** | Git · GitHub · Agile / Scrum · Code review · Technical documentation |
-| **Messaging** | RabbitMQ · Kafka · SQS · Redis Pub/Sub |
+| **Frontend** | React · Next.js · TypeScript |
+| **Styling** | Tailwind CSS · shadcn/ui |
+| **Use Case** | AI chat interfaces · Search UIs · Admin tools · Operational dashboards |
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
 ---
 
-## What I Work On
+## What I Build
 
 ```text
-┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│   Frontend   │────▶│    APIs      │────▶│  AI / Data   │────▶│    Cloud     │
-│ React/Next   │     │ FastAPI/.NET │     │ LLM · RAG    │     │ AWS/GCP/Azure│
-└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+┌──────────────────┐
+│ Documents / Data │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│ Parsing /        │
+│ Enrichment       │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│ Embeddings +     │
+│ Search / Ranking │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│ Retrieval / RAG  │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│ LLM / Agentic AI │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│ Grounded Answer  │
+│ + Citations      │
+└──────────────────┘
 ```
 
-- Scalable web applications and SaaS platforms
-- AI-powered products: chatbots, RAG systems, agents, and recommendation features
-- High-throughput APIs and service-oriented backends
-- Data modeling, vector search, caching strategies, and query optimization
-- Cloud deployments, CI/CD pipelines, and infrastructure automation
+- AI-powered search and document intelligence platforms
+- RAG systems with semantic and vector retrieval
+- Agentic workflows with multi-step search and tool use
+- Citation-grounded LLM applications
+- Structured extraction and classification pipelines
+- High-throughput Python APIs and asynchronous services
+- Data normalization, ranking, deduplication, and enrichment workflows
+- Production AI systems deployed to cloud infrastructure
+
+---
+
+## Selected Engineering Experience
+
+### Regulatory Intelligence & Agentic AI
+
+Built and enhanced an AI-powered regulatory intelligence platform using **Python, FastAPI, Pydantic, SQLAlchemy, AsyncIO, Anthropic Claude, semantic search, and vector search**.
+
+Key contributions:
+
+- Built multi-step agentic retrieval workflows
+- Integrated structured LLM outputs for document and reference extraction
+- Designed related-document discovery and enrichment pipelines
+- Implemented citation-grounded answers to reduce unsupported responses
+- Improved search quality with fuzzy matching, recency scoring, and metadata boosts
+- Separated LLM enrichment from deterministic search services
+- Added async processing, validation, error handling, and automated tests
+
+### High-Throughput Platform Engineering
+
+Worked on high-volume gaming and transactional platforms including **Crash, TurboGames, Slots, Jackpot, and WinBoxes**.
+
+Key contributions:
+
+- Optimized high-volume bet ingestion and stored procedures
+- Improved platform scalability for transaction-heavy workloads
+- Supported modular FastGame architecture and independent deployments
+- Modernized legacy components and upgraded SDK integrations
+- Improved maintainability, release flexibility, and production reliability
+
+### Real-Time Data & Financial Systems
+
+Built backend infrastructure for real-time trading and brokerage platforms.
+
+Key contributions:
+
+- Designed high-throughput APIs and transaction workflows
+- Integrated external financial and liquidity-provider APIs
+- Worked on low-latency and concurrent processing systems
+- Optimized database access and real-time data flows
+- Built reliable distributed backend services
+
+### Python Geospatial Automation
+
+Developed Python automation for geospatial and surveying workflows using **Python, ArcPy, and ArcGIS SDK**.
+
+Key contributions:
+
+- Automated repetitive spatial-data processing
+- Built reusable data-transformation and validation utilities
+- Developed batch-processing workflows for geospatial datasets
+- Improved engineering productivity through Python tooling
+
+---
+
+## Engineering Principles
+
+I focus on AI systems that are:
+
+- **Grounded** — responses should be supported by retrieved evidence
+- **Reliable** — structured validation, testing, error handling, and fallbacks matter
+- **Scalable** — retrieval and model workflows should handle growing data and traffic
+- **Observable** — production AI needs logs, metrics, and traceable behavior
+- **Maintainable** — probabilistic AI logic should be separated from deterministic application logic
+- **Useful** — AI should solve real workflow problems, not just demonstrate model capabilities
 
 ---
 
@@ -189,7 +264,7 @@ I'm a software engineer with **over 10 years of experience** delivering producti
 
 ## Let's Connect
 
-I'm always open to collaborating on interesting products, AI-powered features, architecture challenges, and full-stack engineering work.
+I'm open to collaborating on **Python backend systems, AI/LLM applications, RAG, intelligent search, document processing, retrieval architecture, and production AI infrastructure**.
 
 <p>
   <a href="https://github.com/hombr33">
@@ -200,5 +275,5 @@ I'm always open to collaborating on interesting products, AI-powered features, a
 ---
 
 <p align="center">
-  <i>Thanks for visiting — feel free to explore my repositories.</i>
+  <i>Building reliable AI systems with Python, retrieval, and grounded intelligence.</i>
 </p>
