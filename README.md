@@ -6,7 +6,7 @@
 <h1 align="center">Hi, I'm <a href="https://github.com/hombr33">hombr33</a></h1>
 
 <p align="center">
-  <strong>Senior Python & AI Engineer</strong> · LLM Systems · RAG · Search & Retrieval · Cloud
+  <strong>Senior Software Engineer | Python & AI Engineer</strong> · LLM Systems · RAG · Search & Retrieval · Cloud
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ I'm a senior software engineer focused on **Python, AI/LLM systems, RAG, semanti
 
 My recent work has centered on building production AI systems that do more than call a model — they retrieve the right evidence, validate structured outputs, orchestrate multi-step workflows, and return grounded answers with traceable citations.
 
-- Building production APIs with **Python, FastAPI, Pydantic, SQLAlchemy, and AsyncIO**
+- Building production APIs with **Python, FastAPI, Pydantic, SQLAlchemy, and AsyncIO**, with additional backend experience in **C#, .NET, and Node.js**
 - Designing **RAG pipelines, agentic workflows, semantic search, and vector retrieval**
 - Integrating **Anthropic Claude, OpenAI, and Google Gemini**
 - Building document extraction, classification, enrichment, and search workflows
@@ -47,7 +47,8 @@ My recent work has centered on building production AI systems that do more than 
 
 | | |
 |---|---|
-| **Core** | Python · FastAPI · Pydantic · SQLAlchemy · AsyncIO |
+| **Python** | Python · FastAPI · Pydantic · SQLAlchemy · AsyncIO |
+| **Additional Backend** | C# · .NET · ASP.NET Core · Node.js · NestJS · Express.js |
 | **APIs** | REST · OpenAPI / Swagger · WebSockets · SSE |
 | **Architecture** | Microservices · Distributed Systems · Event-Driven Systems · Clean Architecture |
 | **Processing** | Async Processing · Concurrent Workflows · Background Jobs · Data Pipelines |
@@ -59,6 +60,9 @@ My recent work has centered on building production AI systems that do more than 
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="PyTest" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
 ### AI, LLMs & RAG
