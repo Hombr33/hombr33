@@ -30,13 +30,13 @@ I'm a senior software engineer focused on **Python, AI/LLM systems, RAG, semanti
 
 My recent work has centered on building production AI systems that do more than call a model — they retrieve the right evidence, validate structured outputs, orchestrate multi-step workflows, and return grounded answers with traceable citations.
 
-- Building production APIs with **Python, FastAPI, Pydantic, SQLAlchemy, and AsyncIO**, with additional backend experience in **C#, .NET, and Node.js**
-- Designing **RAG pipelines, agentic workflows, semantic search, and vector retrieval**
+- Building production APIs with **Python, FastAPI, Pydantic, SQLAlchemy, and AsyncIO**, with additional backend experience in **Go, C#, .NET, and Node.js**
+- Designing **RAG pipelines, agentic workflows, semantic search, and vector retrieval** with frameworks like **Pinecone, Qdrant, and Milvus**
 - Integrating **Anthropic Claude, OpenAI, and Google Gemini**
 - Building document extraction, classification, enrichment, and search workflows
 - Designing high-throughput backend services and distributed systems
-- Working with PostgreSQL, MongoDB Atlas, vector search, and retrieval ranking
-- Deploying containerized AI services with Docker, Kubernetes, and cloud infrastructure
+- Working with PostgreSQL, MongoDB Atlas, vector databases, and retrieval ranking
+- Deploying containerized AI services with **Docker, Kubernetes, AWS, Terraform**, and cloud infrastructure
 - Supporting AI products with React, Next.js, and TypeScript when full-stack delivery is needed
 
 ---
@@ -48,7 +48,7 @@ My recent work has centered on building production AI systems that do more than 
 | | |
 |---|---|
 | **Python** | Python · FastAPI · Pydantic · SQLAlchemy · AsyncIO |
-| **Additional Backend** | C# · .NET · ASP.NET Core · Node.js · NestJS · Express.js |
+| **Additional Backend** | Go (Golang) · C# · .NET · ASP.NET Core · Node.js · NestJS · Express.js |
 | **APIs** | REST · OpenAPI / Swagger · WebSockets · SSE |
 | **Architecture** | Microservices · Distributed Systems · Event-Driven Systems · Clean Architecture |
 | **Processing** | Async Processing · Concurrent Workflows · Background Jobs · Data Pipelines |
@@ -62,6 +62,7 @@ My recent work has centered on building production AI systems that do more than 
   <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="PyTest" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
@@ -70,8 +71,8 @@ My recent work has centered on building production AI systems that do more than 
 | | |
 |---|---|
 | **LLM Providers** | Anthropic Claude · OpenAI · Google Gemini |
-| **RAG** | Retrieval-Augmented Generation · Hybrid Retrieval · Context Grounding |
-| **Search** | Semantic Search · Vector Search · Fuzzy Matching · Metadata Filtering · Ranking |
+| **RAG** | Retrieval-Augmented Generation · Hybrid Retrieval · Context Grounding · Citation-Backed Answers |
+| **Search** | Semantic Search · Vector Search · Dense / Sparse Retrieval · Fuzzy Matching · Metadata Filtering · Ranking |
 | **Agentic AI** | Multi-Step Retrieval · Tool Calling · Workflow Orchestration |
 | **LLM Reliability** | Structured Outputs · Citation Grounding · Validation · Guardrails |
 | **Document AI** | Extraction · Classification · Enrichment · Reference Discovery |
@@ -83,6 +84,7 @@ My recent work has centered on building production AI systems that do more than 
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/RAG-7B61FF?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Semantic_Search-005571?style=flat-square" alt="Semantic Search" />
   <img src="https://img.shields.io/badge/Vector_Search-005571?style=flat-square" alt="Vector Search" />
   <img src="https://img.shields.io/badge/Agentic_AI-2EA44F?style=flat-square" alt="Agentic AI" />
 </p>
@@ -93,14 +95,17 @@ My recent work has centered on building production AI systems that do more than 
 |---|---|
 | **Relational** | PostgreSQL · SQLite |
 | **NoSQL** | MongoDB · MongoDB Atlas · Redis |
-| **Vector** | pgvector · Vector Search · Embedding Indexes |
-| **Search** | MongoDB Atlas Search · Semantic Retrieval · Hybrid Ranking |
+| **Vector Databases** | Pinecone · Qdrant · Milvus · pgvector |
+| **Search & Retrieval** | Semantic Search · Hybrid Retrieval · Embedding Indexes · MongoDB Atlas Search · Hybrid Ranking |
 | **Data Workflows** | Data Processing · Validation · Normalization · Deduplication · Batch Processing |
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus" />
   <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
 </p>
 
@@ -177,13 +182,13 @@ My recent work has centered on building production AI systems that do more than 
 ```
 
 - AI-powered search and document intelligence platforms
-- RAG systems with semantic and vector retrieval
+- RAG systems with semantic search and vector databases (Pinecone, Qdrant, Milvus, pgvector)
 - Agentic workflows with multi-step search and tool use
 - Citation-grounded LLM applications
 - Structured extraction and classification pipelines
-- High-throughput Python APIs and asynchronous services
+- High-throughput Python and Go APIs and asynchronous services
 - Data normalization, ranking, deduplication, and enrichment workflows
-- Production AI systems deployed to cloud infrastructure
+- Production AI systems deployed on AWS with Terraform and containers
 
 ---
 
@@ -268,7 +273,7 @@ I focus on AI systems that are:
 
 ## Let's Connect
 
-I'm open to collaborating on **Python backend systems, AI/LLM applications, RAG, intelligent search, document processing, retrieval architecture, and production AI infrastructure**.
+I'm open to collaborating on **Python and Go backend systems, AI/LLM applications, RAG, semantic search, vector databases, document processing, retrieval architecture, and production AI infrastructure on AWS**.
 
 <p>
   <a href="https://github.com/hombr33">
